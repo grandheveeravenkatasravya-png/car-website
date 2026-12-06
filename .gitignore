@@ -1,11 +1,7 @@
-# Raw source videos, archives, and reference stills (website uses optimized WebP assets/)
+# Raw source videos, archives, and reference stills
 *.mp4
 *.zip
 *.png
-clip1frame/
-clip-2frame/
-clip-3frame/
-flow-clipframe/
 
 # OS / editor / environment files
 .DS_Store
